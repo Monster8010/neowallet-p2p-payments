@@ -14,6 +14,10 @@ FastPay necesita un MVP de wallet P2P donde usuarios registrados puedan consulta
 
 NeoWallet centraliza operaciones de saldo y transferencias P2P con trazabilidad, idempotencia, compensacion tipo Saga y auditoria. El MVP esta disenado para demostrar consistencia financiera, resiliencia ante reintentos y visibilidad operativa sin depender de frontend, KYC o procesadores externos.
 
+## Requerimientos del escenario
+
+Las instrucciones academicas usadas como base del MVP estan documentadas en [`docs/requirements/Escenario_2_Requerimientos.md`](docs/requirements/Escenario_2_Requerimientos.md).
+
 ## Regla critica
 
 No se puede perder, crear, duplicar ni destruir dinero durante una transferencia P2P.
@@ -250,4 +254,3 @@ Guia completa: [Demo Guide](docs/DEMO_GUIDE.md)
 ## Estado del proyecto
 
 NeoWallet es un MVP funcional API-first para hackathon. Demuestra pagos P2P con consistencia financiera, trazabilidad, idempotencia, compensacion y auditoria usando una arquitectura simple y defendible.
-
